@@ -24,7 +24,3 @@ This is a single-phase **230 V RMS, 50 Hz** Automatic Transfer Switch (ATS) mode
 2. Confirm `powergui` is set to **Continuous** (or your chosen discrete step) and stop time is `1.0 s`.
 3. Press `Ctrl+D` to update the diagram and to catch wiring, parameter, or sample-time errors without run, then click **Run** and open **Scope** to inspect all four traces.
 
-## Repository Contents
-* `sim/ats_priority_load_shedding.slx` — Simulink R2025b model
-* `docs/circuit-diagram.png` — Block diagram snapshot[cite: 10]
-* `docs/scope-waveforms.png` — Simulation waveform capture[cite: 11]
