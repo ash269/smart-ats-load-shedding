@@ -6,7 +6,7 @@ This is a single-phase **230 V RMS, 50 Hz** Automatic Transfer Switch (ATS) mode
 
 | Schematic | 4-Channel Scope Output |
 | :---: | :---: |
-| ![Simulink ATS Circuit Diagram](docs/circuit-diagram.png) | ![ATS Scope Waveforms](docs/scope-waveforms.png) |
+| ![Simulink ATS Circuit Diagram](imgs/simulink_model.png) | ![ATS Scope Waveforms](imgs/output-waveforms.png) |
 
 ## System Overview
 * **Fault Injection & Main Grid:** Two `Step` blocks (`0.2 s` blackout, `0.6 s` recovery) combine via `Add` and multiply (`Product`) a `50 Hz` (`230 V RMS`, ~`325.27 V` peak) `Sine Wave` driving the `S` input of the Main Grid source[cite: 10].
