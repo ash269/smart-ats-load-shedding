@@ -1,6 +1,6 @@
-# Smart Dual-Source Automatic Transfer Switch (ATS) with Priority Load Shedding
+# Smart Automatic Transfer Switch (ATS) with Priority Load Shedding
 
-Single-phase **230 V RMS, 50 Hz** Automatic Transfer Switch (ATS) model built in **MATLAB/Simulink R2025b** using **Specialized Power Systems (SPS)**. It injects a grid blackout window, monitors grid health via RMS voltage limits, performs break-before-make transfer to a backup source, and sheds/restores non-critical loads with coordination delays[cite: 10, 11].
+This is a single-phase **230 V RMS, 50 Hz** Automatic Transfer Switch (ATS) model built in **MATLAB/Simulink R2025b** using **Specialized Power Systems (SPS) Library**. It injects a "grid blackout"/"fault", monitors grid health via RMS voltage limits, performs break-before-make transfer to a backup source, and sheds/restores non-critical loads with transportation delays.
 
 ## Architecture & Scope Results
 
